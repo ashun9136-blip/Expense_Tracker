@@ -16,4 +16,5 @@ JavaScript (Dynamic Elements)
 Matplotlib (Data Visualization)
 Django Rest Framework (For potential API development)
 JWT (Authentication)
-Installation
+Pandas
+Plotly chart
